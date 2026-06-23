@@ -1,0 +1,14 @@
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\bin\Debug\net10.0\first code in JetBrains.exe
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\bin\Debug\net10.0\first code in JetBrains.deps.json
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\bin\Debug\net10.0\first code in JetBrains.runtimeconfig.json
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\bin\Debug\net10.0\first code in JetBrains.dll
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\bin\Debug\net10.0\first code in JetBrains.pdb
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.AssemblyInfoInputs.cache
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.AssemblyInfo.cs
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.csproj.CoreCompileInputs.cache
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.dll
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\refint\first code in JetBrains.dll
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.pdb
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\first code in JetBrains.genruntimeconfig.cache
+C:\Users\User\RiderProjects\first code in JetBrains\first code in JetBrains\obj\Debug\net10.0\ref\first code in JetBrains.dll
